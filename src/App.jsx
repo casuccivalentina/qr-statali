@@ -10,10 +10,10 @@ export default function MenuLanding() {
     return;
   }
 
-  const numeroRistorante = "390456319169"; // <-- metti il tuo numero
+  const numeroRistorante = "390456319169"; 
 
   const messaggio = encodeURIComponent(
-    "Ciao! Vorrei ricevere lo sconto 🍕"
+    "Codice: QRCODE01"
   );
 
   window.location.href = `https://wa.me/${numeroRistorante}?text=${messaggio}`;
@@ -47,7 +47,7 @@ export default function MenuLanding() {
         {/* OPZIONE B */}
         <div className="border border-red-500/40 rounded-xl p-4 bg-black/40">
           <p className="text-sm font-medium mb-3">
-            🎁 10% di sconto su WhatsApp
+            Ricevi le tue promozioni esclusive su WhatsApp
           </p>
 
           <input
@@ -73,7 +73,7 @@ export default function MenuLanding() {
             onClick={handleSubmit}
             className="w-full bg-red-600 hover:bg-red-700 transition text-white py-3 rounded-xl text-sm font-medium"
           >
-            Accedi e ottieni sconto
+            Accedi
           </button>
           <p className="text-xs text-gray-400 mt-4">
             <a href="/privacy" className="underline">
